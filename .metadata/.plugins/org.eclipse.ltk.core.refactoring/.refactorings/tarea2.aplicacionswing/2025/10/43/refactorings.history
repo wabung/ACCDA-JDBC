@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename local variable &apos;tabla&apos; in &apos;metodos.Metodos.obtenerDatosPeliculas(...)&apos; to &apos;film&apos;&#x0D;&#x0A;- Original project: &apos;tarea2.aplicacionswing&apos;&#x0D;&#x0A;- Original element: &apos;metodos.Metodos.obtenerDatosPeliculas(String).tabla&apos;&#x0D;&#x0A;- Renamed element: &apos;tabla&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename local variable &apos;tabla&apos;" id="org.eclipse.jdt.ui.rename.local.variable" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;metodos{Metodos.java[Metodos~obtenerDatosPeliculas~QString;@tabla!396!407!403!407!QString;!0!true" name="film" references="true" stamp="1761307207173" version="1.0"/>
+</session>

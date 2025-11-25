@@ -1,0 +1,18 @@
+String dni = registro[1];
+                        String nombre = registro[2];
+                        String especialidad = registro[3];
+                        String telefono = registro[4];
+                        
+                        // Insertar profesor y obtener el ID generado
+                        String sqlProfesor = "INSERT INTO Profesor (DNI, Nombre, Especialidad, Telefono) VALUES (?, ?, ?, ?)";
+                        PreparedStatement stmProfesor = conn.prepareStatement(sqlProfesor, PreparedStatement.RETURN_GENERATED_KEYS);
+                        
+                        stmProfesor.setString(1, dni);
+                        stmProfesor.setString(2, nombre);
+                        stmProfesor.setString(3, especialidad);
+                        stmProfesor.setString(4, telefono);
+                        
+                        stmProfesor.executeUpdate();
+                        
+                        // Consultar el ID autoincremental generado
+                        ResultSet rs = stmProfesor.getGeneratedKeys();

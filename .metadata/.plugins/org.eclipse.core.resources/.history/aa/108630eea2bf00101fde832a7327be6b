@@ -1,0 +1,63 @@
+package dao;
+
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.SQLException;
+import java.util.List;
+
+import conexion.Conexion;
+import modelos.Country;
+
+public class DaoCityImpl implements DaoCity{
+
+	private static DaoCityImpl instancia;
+	
+	static {
+		instancia = new DaoCityImpl();
+	}
+	
+	private DaoCityImpl() {
+		
+	}
+	
+	
+	public static DaoCityImpl getInstancia() {
+		return instancia;
+	}
+
+
+
+	@Override
+	public int insertar(Country pais) throws SQLException {
+		
+		String sql = "INSERT INTO country (ID, Name, CountryCode, District, Population) VALUES (?, ?, ?, ?, ?);";
+		int result;
+		
+		try(Connection conn = Conexion.conectar();
+			PreparedStatement pstm = conn.prepareStatement(sql)){
+			
+		}
+		
+		
+		return 0;
+	}
+
+	@Override
+	public List<Country> mostrar() throws SQLException {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public void actualizar(Country pais) throws SQLException {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void borrar(int id) throws SQLException {
+		// TODO Auto-generated method stub
+		
+	}
+
+}
